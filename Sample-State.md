@@ -1,17 +1,20 @@
     {
       entities:{
-        users:{0:{}, 1:{}...}, 
-        tracks:{0:{}, 1:{}...},
-        lists:{0:{}, 1:{}...}
+        users:{1:{id:1, username:'', city:'', country:'', thumbnail_url:'', banner_url:'', firstname:'', 
+              lastname:''},...}, 
+        tracks:{1:{id:1, title:'', song:'', art_url:'', artist_id:''}...},
+        comments:{1:{id:1, body:'', author_id:'', track_id:''},
+        lists:{1:{}...}
       },
       UI:{
-        jukebox: 'song ON/OFF'
+        song_playing: true/false
     
       },
       errors:{
-      login_error:{},
-      track_error:{},
-      profile_error:{}
+      login_form_error:{},
+      track_form_error:{},
+      profile_form_error:{},
+      signup_form_error:{}
       },
       session:{
 
