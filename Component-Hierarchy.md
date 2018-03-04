@@ -20,7 +20,7 @@
 3. Main Track Index Container 
 4. Main Track Index -Initial home page
 5. Track show container
-6. Track show page
+6. Track show page -contains comments and comment form 
 7. Track create container
 8. Track update container
 9. Track form, connect to create and update container 
@@ -34,4 +34,4 @@
 1. show component rendered by track/user pages
 2. comment create container
 3. comment update container
-4. comment form 
+4. comment form -located on track show page
