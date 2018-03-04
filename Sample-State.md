@@ -13,12 +13,12 @@
     
       },
       errors:{
-      login_form_error:{},
-      track_form_error:{},
-      profile_form_error:{},
-      signup_form_error:{}
+        login_form_error:{},
+        track_form_error:{},
+        profile_form_error:{},
+        signup_form_error:{}
       },
       session:{
-
+        current_user:{:userId, :username}
       }
     }
