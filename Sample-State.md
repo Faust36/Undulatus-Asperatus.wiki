@@ -7,7 +7,9 @@
         lists:{1:{}...}
       },
       UI:{
-        song_playing: true/false
+        song_playing: true/false,
+        current_song: :songId,
+        song_queue: [:songId, :songId, ...]
     
       },
       errors:{
