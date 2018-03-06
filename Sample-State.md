@@ -10,7 +10,7 @@
         song_playing: true/false,
         current_song: :songId,
         song_queue: [:songId, :songId, ...]
-    
+        current_timestamp: html 
       },
       errors:{
         login_form_error:{},
