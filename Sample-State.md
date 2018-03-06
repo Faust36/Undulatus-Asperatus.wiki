@@ -19,6 +19,6 @@
         signup_form_error:{}
       },
       session:{
-        current_user:{:userId, :username}
+        current_user:{:userId}
       }
     }
