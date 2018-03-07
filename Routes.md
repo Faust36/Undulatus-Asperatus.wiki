@@ -22,8 +22,8 @@ Comments:
 Follows or Likes
 
 FRONTEND:
-1. /login
-2. /signup
+1. /login *removed in favor of a modal
+2. /signup *removed in favor of a modal
 3. /tracks -all tracks
 4. */tracks/discover -lists of tracks grouped by artist/genre/creation time 
 5. */tracks/chart  -list of tracks ordered by number of plays
